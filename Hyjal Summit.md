@@ -54,7 +54,10 @@ Lunar Cascade
 
 ## Strategy
 
-For **Lunar Cascade**, run to the bridge opposite the entrance and hide under it to LoS the cast
+For **Lunar Cascade**, run to the bridge opposite the entrance and hide under it to LoS the cast.
+
+Example: [Lunar Cascade positioning (Twitch clip)](https://www.twitch.tv/sco/clip/ToughSecretiveSardineSaltBae-It-sV4Q4aG-V6iXM)
+
 # Kathriss the Haunted:
 
 ## Abilities
