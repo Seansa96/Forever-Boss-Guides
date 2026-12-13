@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def render():
     page = (ROOT / "index.html").read_text(encoding="utf-8")
-    page = re.sub(r"^---\s*\n---\s*\n", "", page)
+    page = re.sub(r"^---\n.*?\n---\s*\n", "", page, flags=re.S)
     for raid, filename in [("barrow", "Barrow Deeps.md"), ("hyjal", "Hyjal Summit.md")]:
         pattern = r"{% capture " + raid + r"_notes %}.*?{{ " + raid + r"_notes \| markdownify }}"
         rendered = markdown.markdown((ROOT / filename).read_text(encoding="utf-8"), extensions=["extra", "nl2br"])
