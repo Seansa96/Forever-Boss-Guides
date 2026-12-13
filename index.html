@@ -43,16 +43,16 @@ layout: null
         <div class="raid-heading"><div><p class="eyebrow">BENEATH KALIMDOR</p><h2 id="barrow-title">Barrow Deeps</h2></div><span class="raid-pill">10 players</span></div>
         <p class="raid-description">Five encounters in the current guild notes. Pick a boss to jump to the plan.</p>
         <div class="source-notes" data-heading="h2">
-{% capture barrow_notes %}{% include_relative "Barrow Deeps.md" %}{% endcapture %}
-{{ barrow_notes | markdownify }}
+{% assign barrow_guide = site.pages | where: "path", "Barrow Deeps.md" | first %}
+{{ barrow_guide.content | markdownify }}
         </div>
       </section>
       <section id="hyjal" class="raid-panel" data-raid="hyjal" aria-labelledby="hyjal-title">
         <div class="raid-heading"><div><p class="eyebrow">AT THE SUMMIT</p><h2 id="hyjal-title">Hyjal Summit</h2></div><span class="raid-pill">20 players</span></div>
         <p class="raid-description">Twelve boss sections, with more strategies to fill in as we progress.</p>
         <div class="source-notes" data-heading="h1">
-{% capture hyjal_notes %}{% include_relative "Hyjal Summit.md" %}{% endcapture %}
-{{ hyjal_notes | markdownify }}
+{% assign hyjal_guide = site.pages | where: "path", "Hyjal Summit.md" | first %}
+{{ hyjal_guide.content | markdownify }}
         </div>
       </section>
       <p id="no-results" hidden>No matching bosses in this raid. Try another name or mechanic.</p>

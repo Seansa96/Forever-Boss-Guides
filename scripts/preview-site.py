@@ -11,7 +11,7 @@ def render():
     page = (ROOT / "index.html").read_text(encoding="utf-8")
     page = re.sub(r"^---\n.*?\n---\s*\n", "", page, flags=re.S)
     for raid, filename in [("barrow", "Barrow Deeps.md"), ("hyjal", "Hyjal Summit.md")]:
-        pattern = r"{% capture " + raid + r"_notes %}.*?{{ " + raid + r"_notes \| markdownify }}"
+        pattern = r"{% assign " + raid + r"_guide = .*?{{ " + raid + r"_guide.content \| markdownify }}"
         rendered = markdown.markdown((ROOT / filename).read_text(encoding="utf-8"), extensions=["extra", "nl2br"])
         page = re.sub(pattern, lambda match: rendered, page, flags=re.S)
     return re.sub(r"{{ '([^']+)' \| relative_url }}", lambda match: match[1], page).encode("utf-8")
