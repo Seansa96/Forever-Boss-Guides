@@ -1,0 +1,12 @@
+title: Forever Boss Guides
+description: Guild strategy notes for Hyjal Summit and Barrow Deeps in World of Warcraft Forever.
+url: https://seansa96.github.io
+baseurl: /Forever-Boss-Guides
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: true
+exclude:
+  - scripts
+  - README.md
+  - Raid Times.md

@@ -1,0 +1,66 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guild raid strategy notes, boss mechanics, and positioning clips for World of Warcraft Forever.">
+  <meta name="theme-color" content="#11191b">
+  <title>Forever · Raid fieldnotes</title>
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  <script src="{{ '/assets/site.js' | relative_url }}" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#guides">Skip to boss guides</a>
+  <header class="masthead">
+    <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark" aria-hidden="true">F</span><span>FOREVER<span class="brand-subtitle">GUILD RAID GUIDES</span></span></a>
+    <a class="repo-link" href="https://github.com/Seansa96/Forever-Boss-Guides">View on GitHub</a>
+  </header>
+  <div class="page-shell">
+    <aside class="sidebar" aria-label="Guide navigation">
+      <p class="eyebrow">THE RAID JOURNAL</p>
+      <nav class="raid-picker" aria-label="Choose a raid">
+        <a href="#barrow" class="raid-choice active" data-raid="barrow"><span>Barrow Deeps</span><span class="raid-size">10 PLAYER</span></a>
+        <a href="#hyjal" class="raid-choice" data-raid="hyjal"><span>Hyjal Summit</span><span class="raid-size">20 PLAYER</span></a>
+      </nav>
+      <label class="search-label" for="boss-search">Find a boss or mechanic</label>
+      <input id="boss-search" type="search" placeholder="Search this raid…" autocomplete="off">
+      <nav id="boss-nav" aria-label="Bosses in this raid"></nav>
+      <p class="sidebar-note">Our notes, our approach.<br>Questions in the notes are still open.</p>
+    </aside>
+    <main id="guides" tabindex="-1">
+      <div class="intro">
+        <p class="eyebrow">WORLD OF WARCRAFT · FOREVER</p>
+        <h1>Know the fight.<br><em>Make the pull.</em></h1>
+        <p class="intro-copy">The guild’s fieldnotes for raid night. Mechanics, positioning, and the plan—all in one place.</p>
+        <div class="intro-stats"><span><strong>2</strong> raids</span><span><strong>17</strong> boss sections</span><span class="notes-tag">WORKING STRATEGY NOTES</span></div>
+      </div>
+      <div id="search-status" role="status" aria-live="polite"></div>
+      <section id="barrow" class="raid-panel" data-raid="barrow" aria-labelledby="barrow-title">
+        <div class="raid-heading"><div><p class="eyebrow">BENEATH KALIMDOR</p><h2 id="barrow-title">Barrow Deeps</h2></div><span class="raid-pill">10 players</span></div>
+        <p class="raid-description">Five encounters in the current guild notes. Pick a boss to jump to the plan.</p>
+        <div class="source-notes" data-heading="h2">
+{% capture barrow_notes %}{% include_relative Barrow Deeps.md %}{% endcapture %}
+{{ barrow_notes | markdownify }}
+        </div>
+      </section>
+      <section id="hyjal" class="raid-panel" data-raid="hyjal" aria-labelledby="hyjal-title">
+        <div class="raid-heading"><div><p class="eyebrow">AT THE SUMMIT</p><h2 id="hyjal-title">Hyjal Summit</h2></div><span class="raid-pill">20 players</span></div>
+        <p class="raid-description">Twelve boss sections, with more strategies to fill in as we progress.</p>
+        <div class="source-notes" data-heading="h1">
+{% capture hyjal_notes %}{% include_relative Hyjal Summit.md %}{% endcapture %}
+{{ hyjal_notes | markdownify }}
+        </div>
+      </section>
+      <p id="no-results" hidden>No matching bosses in this raid. Try another name or mechanic.</p>
+      <footer>
+        <p>Built for the next pull.</p>
+        <p>Guild strategy notes · <a href="https://github.com/Seansa96/Forever-Boss-Guides">Edit the guides on GitHub</a></p>
+        <details><summary>Image credits</summary><p>World of Warcraft imagery © Blizzard Entertainment. Boss portraits sourced from <a href="https://www.method.gg/wow-forever/raids">Method’s WoW Forever raid guides</a>. Each portrait links to its source. <a href="{{ '/assets/image-sources.json' | relative_url }}">Full image source list</a>.</p></details>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

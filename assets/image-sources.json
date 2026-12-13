@@ -1,0 +1,121 @@
+[
+  {
+    "boss": "bandalar",
+    "image": "assets/bosses/bandalar.png",
+    "original": "https://www.method.gg/images/guides/raids/hyjal-summit/bandalar.png",
+    "source": "https://www.method.gg/wow-forever/raids/hyjal-summit/bandalar",
+    "credit": "World of Warcraft imagery \u00a9 Blizzard Entertainment; portrait source: Method."
+  },
+  {
+    "boss": "tracker-stillwind",
+    "image": "assets/bosses/tracker-stillwind.png",
+    "original": "https://www.method.gg/images/guides/raids/hyjal-summit/tracker-stillwind.png",
+    "source": "https://www.method.gg/wow-forever/raids",
+    "credit": "World of Warcraft imagery \u00a9 Blizzard Entertainment; portrait source: Method."
+  },
+  {
+    "boss": "old-gloomlurker",
+    "image": "assets/bosses/old-gloomlurker.png",
+    "original": "https://www.method.gg/images/guides/raids/hyjal-summit/old-gloomlurker.png",
+    "source": "https://www.method.gg/wow-forever/raids/hyjal-summit/old-gloomlurker",
+    "credit": "World of Warcraft imagery \u00a9 Blizzard Entertainment; portrait source: Method."
+  },
+  {
+    "boss": "anara-chillwind",
+    "image": "assets/bosses/anara-chillwind.png",
+    "original": "https://www.method.gg/images/guides/raids/hyjal-summit/anara-chillwind.png",
+    "source": "https://www.method.gg/wow-forever/raids/hyjal-summit/anara-chillwind",
+    "credit": "World of Warcraft imagery \u00a9 Blizzard Entertainment; portrait source: Method."
+  },
+  {
+    "boss": "kathris-the-haunted",
+    "image": "assets/bosses/kathris-the-haunted.png",
+    "original": "https://www.method.gg/images/guides/raids/hyjal-summit/kathris-the-haunted.png",
+    "source": "https://www.method.gg/wow-forever/raids/hyjal-summit/kathris-the-haunted",
+    "credit": "World of Warcraft imagery \u00a9 Blizzard Entertainment; portrait source: Method."
+  },
+  {
+    "boss": "gharalis-the-abyssal",
+    "image": "assets/bosses/gharalis-the-abyssal.png",
+    "original": "https://www.method.gg/images/guides/raids/hyjal-summit/gharalis-the-abyssal.png",
+    "source": "https://www.method.gg/wow-forever/raids",
+    "credit": "World of Warcraft imagery \u00a9 Blizzard Entertainment; portrait source: Method."
+  },
+  {
+    "boss": "elder-minderel",
+    "image": "assets/bosses/elder-minderel.png",
+    "original": "https://www.method.gg/images/guides/raids/hyjal-summit/elder-minderel.png",
+    "source": "https://www.method.gg/wow-forever/raids",
+    "credit": "World of Warcraft imagery \u00a9 Blizzard Entertainment; portrait source: Method."
+  },
+  {
+    "boss": "the-wild-king",
+    "image": "assets/bosses/the-wild-king.png",
+    "original": "https://www.method.gg/images/guides/raids/hyjal-summit/the-wild-king.png",
+    "source": "https://www.method.gg/wow-forever/raids",
+    "credit": "World of Warcraft imagery \u00a9 Blizzard Entertainment; portrait source: Method."
+  },
+  {
+    "boss": "nythus-the-dreambound",
+    "image": "assets/bosses/nythus-the-dreambound.png",
+    "original": "https://www.method.gg/images/guides/raids/hyjal-summit/nythus-the-dreambound.png",
+    "source": "https://www.method.gg/wow-forever/raids",
+    "credit": "World of Warcraft imagery \u00a9 Blizzard Entertainment; portrait source: Method."
+  },
+  {
+    "boss": "time-lost-battalion",
+    "image": "assets/bosses/time-lost-battalion.png",
+    "original": "https://www.method.gg/images/guides/raids/hyjal-summit/time-lost-battalion.png",
+    "source": "https://www.method.gg/wow-forever/raids/hyjal-summit/time-lost-battalion",
+    "credit": "World of Warcraft imagery \u00a9 Blizzard Entertainment; portrait source: Method."
+  },
+  {
+    "boss": "sylvestris-dusksong",
+    "image": "assets/bosses/sylvestris-dusksong.png",
+    "original": "https://www.method.gg/images/guides/raids/hyjal-summit/sylvestris-dusksong.png",
+    "source": "https://www.method.gg/wow-forever/raids",
+    "credit": "World of Warcraft imagery \u00a9 Blizzard Entertainment; portrait source: Method."
+  },
+  {
+    "boss": "ancient-of-decay",
+    "image": "assets/bosses/ancient-of-decay.png",
+    "original": "https://www.method.gg/images/guides/raids/hyjal-summit/ancient-of-decay.png",
+    "source": "https://www.method.gg/wow-forever/raids/hyjal-summit/ancient-of-decay",
+    "credit": "World of Warcraft imagery \u00a9 Blizzard Entertainment; portrait source: Method."
+  },
+  {
+    "boss": "chillhowl",
+    "image": "assets/bosses/chillhowl.png",
+    "original": "https://www.method.gg/images/guides/raids/the-barrow-deeps/chillhowl.png",
+    "source": "https://www.method.gg/wow-forever/raids/the-barrow-deeps/chillhowl",
+    "credit": "World of Warcraft imagery \u00a9 Blizzard Entertainment; portrait source: Method."
+  },
+  {
+    "boss": "khalith-the-dreadspinner",
+    "image": "assets/bosses/khalith-the-dreadspinner.png",
+    "original": "https://www.method.gg/images/guides/raids/the-barrow-deeps/khalith-the-dreadspinner.png",
+    "source": "https://www.method.gg/wow-forever/raids/the-barrow-deeps/khalith-the-dreadspinner",
+    "credit": "World of Warcraft imagery \u00a9 Blizzard Entertainment; portrait source: Method."
+  },
+  {
+    "boss": "amethrax",
+    "image": "assets/bosses/amethrax.png",
+    "original": "https://www.method.gg/images/guides/raids/the-barrow-deeps/amethrax.png",
+    "source": "https://www.method.gg/wow-forever/raids/the-barrow-deeps/amethrax",
+    "credit": "World of Warcraft imagery \u00a9 Blizzard Entertainment; portrait source: Method."
+  },
+  {
+    "boss": "well-of-sorrow",
+    "image": "assets/bosses/well-of-sorrow.png",
+    "original": "https://www.method.gg/images/guides/raids/the-barrow-deeps/well-of-sorrow.png",
+    "source": "https://www.method.gg/wow-forever/raids/the-barrow-deeps/well-of-sorrow",
+    "credit": "World of Warcraft imagery \u00a9 Blizzard Entertainment; portrait source: Method."
+  },
+  {
+    "boss": "elder-tangleclaw",
+    "image": "assets/bosses/elder-tangleclaw.png",
+    "original": "https://www.method.gg/images/guides/raids/the-barrow-deeps/elder-tangleclaw.png",
+    "source": "https://www.method.gg/wow-forever/raids/the-barrow-deeps/elder-tangleclaw",
+    "credit": "World of Warcraft imagery \u00a9 Blizzard Entertainment; portrait source: Method."
+  }
+]
